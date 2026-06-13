@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Z.ai Code Scaffold - AI-Powered Development",
+  title: "HIROKI ECO CLEANING SERVICE SDN BHD",
   description: "Modern Next.js scaffold optimized for AI-powered development with Z.ai. Built with TypeScript, Tailwind CSS, and shadcn/ui.",
   keywords: ["Z.ai", "Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "AI development", "React"],
   authors: [{ name: "Z.ai Team" }],
@@ -22,16 +22,16 @@ export const metadata: Metadata = {
     icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
   },
   openGraph: {
-    title: "Z.ai Code Scaffold",
-    description: "AI-powered development with modern React stack",
-    url: "https://chat.z.ai",
-    siteName: "Z.ai",
+    title: "HIROKI ECO CLEANING SERVICE SDN BHD",
+    description: "Modern Next.js scaffold optimized for AI-powered development with Z.ai.",
+    url: "https://hiroki-cleaning-website.vercel.app",
+    siteName: "Hiroki Eco Cleaning",
     type: "website",
   },
-  twitter: {
+ twitter: {
     card: "summary_large_image",
-    title: "Z.ai Code Scaffold",
-    description: "AI-powered development with modern React stack",
+    title: "HIROKI ECO CLEANING SERVICE SDN BHD",
+    description: "Modern Next.js scaffold optimized for AI-powered development with Z.ai.",
   },
 };
 
